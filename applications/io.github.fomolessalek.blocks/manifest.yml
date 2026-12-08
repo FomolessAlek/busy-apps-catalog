@@ -2,13 +2,19 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/FomolessAlek/block-party.git
-    commit_sha: 9fa3498c0884f129ae5145eff03513008eac346b  # v1.0.0
+    commit_sha: 5db54cfa3165fda05a7c77bfe15abb7ab7d8be8b  # v1.0.0
 
 category: info-feeds
 
 short_description: Bitcoin blocks, fees, halving countdown and price, with a dropping block and a blink for every new block.
 
 description: "@README.md"
+
+controls:
+  start: Next view
+  encoder: Turn to switch between block, fees, halving and price
+  ok: Next view
+  back: Quit the app
 
 changelog: |
   First version: block height, fees, halving countdown and price, a new-block animation and a back display summary.
