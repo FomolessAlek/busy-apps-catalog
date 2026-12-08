@@ -2,13 +2,19 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/FomolessAlek/power-price.git
-    commit_sha: 9e399fdd9ad475d088947b34b6d3d8b8ae52697b  # v1.0.0
+    commit_sha: 821567ab20dfaf7fc76dbb31387c834bee95905e  # v1.0.0
 
 category: smart-home
 
 short_description: Live electricity price and the cheapest 3 hours of the day, for 26 European market zones.
 
 description: "@README.md"
+
+controls:
+  start: Next view
+  encoder: Turn to switch between the price now, the day chart and the cheapest window
+  ok: Next view
+  back: Quit the app
 
 changelog: |
   First version: price now, today's hourly chart and the cheapest 3-hour window, with a back display summary.
