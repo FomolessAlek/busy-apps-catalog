@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/FomolessAlek/block-party.git
-    commit_sha: 5db54cfa3165fda05a7c77bfe15abb7ab7d8be8b  # v1.0.0
+    commit_sha: dea42d62f152d44b5f88e6bdc38c894f18d6a376  # v1.0.0
 
 category: info-feeds
 
