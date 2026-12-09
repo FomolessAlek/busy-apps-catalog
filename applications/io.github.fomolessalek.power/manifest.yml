@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/FomolessAlek/power-price.git
-    commit_sha: 821567ab20dfaf7fc76dbb31387c834bee95905e  # v1.0.0
+    commit_sha: 53b124eda0ad3a521124f354857403d1e291004c  # v1.0.0
 
 category: smart-home
 
